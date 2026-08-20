@@ -1,0 +1,4 @@
+node_modules/
+
+# Never commit your gh-timer config — it contains your GitHub token
+~/.gh-timer/

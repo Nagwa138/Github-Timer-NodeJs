@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item *)",
+      "PowerShell(Get-ChildItem \"D:\\\\Projects\\\\git_timer\" -Recurse -Exclude \"node_modules\" | Where-Object { !$_.FullName.Contains\\(\"node_modules\"\\) } | Select-Object FullName)",
+      "PowerShell(node -e \"import\\('./src/commands/init.js'\\).then\\(\\(\\) => console.log\\('OK'\\)\\).catch\\(e => console.error\\(e.message\\)\\)\" 2>&1)"
+    ]
+  }
+}
